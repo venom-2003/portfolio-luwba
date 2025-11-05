@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+}
+
+
+#intro {
+    background-color: #e0f0ff;
+    text-align: center;
+    padding: 20px;
+    color: #333;
+}
+
+
+h1, h2 {
+    color: #222;
+}
+
+p {
+    font-size: 16px;
+}
+
+
+.skill {
+    display: inline-block;
+    background-color: #e0ffe0;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 4px;
+}
+
+
+input[type="text"], input[type="email"] {
+    width: 60%;
+    padding: 5px;
+    margin: 5px 0;
+    border: 1px solid #aaa;
+}
+
+a[target="_blank"] {
+    text-decoration: none;
+    color: #0077cc;
+}
+
+button:hover, a:hover {
+    background-color: #0077cc;
+    color: white;
+}
+
+.projects li:first-child {
+    font-weight: bold;
+    color: #d9534f;
+}
+
+h2::before {
+    content: "★ ";
+    color: #ff9900;
+}
+
+.skills li {
+    list-style: none;
+}
+
+.projects > ul > li {
+    margin: 5px 0;
+}
+
+h2 + ul {
+    border-top: 2px solid #ccc;
+}
+
+p {
+    color: green; /* element style */
+}
+.intro-text {
+    color: blue; /* class style overrides element */
+}
+#intro p {
+    color: darkred; /* ID style overrides class */
+}
+
+footer {
+    text-align: center;
+    background-color: #eee;
+    padding: 10px;
+    margin-top: 20px;
+}
